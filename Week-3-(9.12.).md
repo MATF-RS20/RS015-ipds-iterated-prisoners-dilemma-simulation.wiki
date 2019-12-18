@@ -25,7 +25,7 @@ DONE:
 
 ![Imgur2](https://i.imgur.com/9baVTjA.jpg)
 
-**Darinka having a nervous breakdown colorized**
+**Darinka having a nervous breakdown colorized:**
 
 ![Imgur3](https://i.imgur.com/cK9O4eD.jpg)
 
