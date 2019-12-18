@@ -16,6 +16,7 @@ DONE:
 - implemented orientation and color of specimen depending on their orientation and strategy
 - made it so all chicks are centered at all times, scaled all of them down
 - had a nervous breakdown because we realized we don't have the same version of qt 
+- had a second nervous breakdown because of Catch
 
 **Early specimen representation:**
 
@@ -25,9 +26,13 @@ DONE:
 
 ![Imgur2](https://i.imgur.com/9baVTjA.jpg)
 
-**Darinka having a nervous breakdown colorized:**
+**Darinka having a nervous breakdown while testing colorized:**
 
 ![Imgur3](https://i.imgur.com/cK9O4eD.jpg)
+
+**Darinka having a second nervous breakdown while testing colorized:**
+
+![Imgur4](https://i.imgur.com/33LlHUT.jpg)
 
 NEXT WEEK PLAN:
 - implement specimen memory
