@@ -12,10 +12,6 @@ DONE:
 ![](https://i.imgur.com/m9pC6cG.png)
 ![](https://i.imgur.com/Bzd29jA.jpg)
 
-**UML:**
-
-![](https://i.imgur.com/REIlsYm.png)
-
 NEXT WEEK PLAN:
 
 - make assets for Specimen
