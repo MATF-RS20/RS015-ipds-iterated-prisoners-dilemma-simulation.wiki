@@ -5,7 +5,7 @@ DONE:
 - tried working in Unreal, realized it was more realistic to make this in qt
 - set up YouTrack with descriptions of features, sketches, timers, links, tasks, deadlines, etc.
 
-![Early stages of Unreal Engine development](https://imgur.com/EDBf4P5)
+![Imgur](https://i.imgur.com/EDBf4P5.png)
 
 NEXT WEEK PLAN:
 
