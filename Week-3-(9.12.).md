@@ -15,7 +15,7 @@ DONE:
 - added initializer for random positions for food (used in 2 classes, will later be boiled down to 1)
 - implemented orientation and color of specimen depending on their orientation and strategy
 - made it so all chicks are centered at all times, scaled all of them down
-- had a nervous breakdown because we realized we don't have the same qt 
+- had a nervous breakdown because we realized we don't have the same version of qt 
 
 **Early specimen representation:**
 
