@@ -2,6 +2,7 @@ DONE:
 
 - decided on the idea
 - drafted UML
+- made specimen representation in Blender
 - tried working in Unreal, realized it was more realistic to make this in qt
 - set up YouTrack with descriptions of features, sketches, timers, links, tasks, deadlines, etc.
 
