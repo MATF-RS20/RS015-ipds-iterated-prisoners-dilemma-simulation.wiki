@@ -18,6 +18,10 @@ DONE:
 - had a nervous breakdown because we realized we don't have the same version of qt 
 - had a second nervous breakdown because of Catch
 
+**UML:**
+
+![](https://i.imgur.com/REIlsYm.png)
+
 **Early specimen representation:**
 
 ![Imgur1](https://i.imgur.com/Wtt1Ket.jpg)
