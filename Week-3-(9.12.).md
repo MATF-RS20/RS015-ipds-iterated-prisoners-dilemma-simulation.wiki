@@ -22,15 +22,11 @@ DONE:
 
 ![](https://i.imgur.com/REIlsYm.png)
 
-**Early specimen representation:**
-
-![Imgur1](https://i.imgur.com/Wtt1Ket.jpg)
-
 **Chickens:**
 
 ![](https://i.imgur.com/D7Mm9Kr.png)
 
-**Finalized specimen representation:**
+**Simulation UI week progress:**
 
 ![](https://i.imgur.com/SQlIAhp.jpg)
 ![](https://i.imgur.com/7jVkIrK.jpg)
