@@ -1,0 +1,12 @@
+DONE
+- removing unnecessary 'this->' everywhere
+- fixed the bug when drawing specimen (radius increased for unknown reason after some unrelated changes)
+- implemented logic behind logging info to stateHistory
+- implemented playRound for Simulation (resolving conflict between specimen on the same food)
+- fixed food slider which started at 0 causing SEGFAULT in food picking
+- implemented timer which calls advance at 30fps from mainwindow
+- implemented slot to call one iteration of simulation (one round) every second
+- problem: Circle diametar, random gaps between specimen
+- current number of specimen now updates after each iteration
+- diametar of the specimen circle is smaller
+- MainWindow changed to 60fps
