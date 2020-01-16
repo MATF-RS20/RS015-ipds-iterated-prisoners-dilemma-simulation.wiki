@@ -22,13 +22,13 @@ DONE:
 
 ![](https://i.imgur.com/REIlsYm.png)
 
-**Chickens:**
-
-![](https://i.imgur.com/D7Mm9Kr.png)
-
 **Early specimen representation:**
 
 ![Imgur1](https://i.imgur.com/Wtt1Ket.jpg)
+
+**Chickens:**
+
+![](https://i.imgur.com/D7Mm9Kr.png)
 
 **Finalized specimen representation:**
 
