@@ -20,7 +20,7 @@ DONE:
 - implemented random assigning food to specimen and huge inner logic
 - implemented sorting foods by id
 - added different colors to chicks according to their type (strategy), centered and scaled the chicks down
-- refactored MainWindow to avoid double deallocation, memleak, constructor throwing exceptions, and other nasty things
+- refactored MainWindow to avoid double deallocation, memleak, constructor throwing exceptions, and other nasty things (there are still some bugs related to this left)
 - refactored code and followed through naming convention that we initially agreed on
 
 **Chickens:**
