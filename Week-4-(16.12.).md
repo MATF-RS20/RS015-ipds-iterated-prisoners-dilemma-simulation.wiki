@@ -38,5 +38,5 @@ DONE:
 
 **We also learned that it's a bad idea to set positions according to objects' IDs......that are implemented to grow with each new specimen on the field. And there were many, many specimen born and dead in each round or when creating new simulation with different parameters. What was happening:**
 
-![](https://i.imgur.com/StGWX1T.gif)
+![](https://i.imgur.com/0QGJVyB.gif)
 
