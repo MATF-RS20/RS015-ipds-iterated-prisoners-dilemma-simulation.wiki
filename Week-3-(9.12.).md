@@ -22,13 +22,18 @@ DONE:
 
 ![](https://i.imgur.com/REIlsYm.png)
 
+**Chickens:**
+
+![](https://i.imgur.com/D7Mm9Kr.png)
+
 **Early specimen representation:**
 
 ![Imgur1](https://i.imgur.com/Wtt1Ket.jpg)
 
 **Finalized specimen representation:**
 
-![Imgur2](https://i.imgur.com/9baVTjA.jpg)
+![](https://i.imgur.com/SQlIAhp.jpg)
+![](https://i.imgur.com/7jVkIrK.jpg)
 
 **Darinka having a nervous breakdown while testing colorized:**
 
@@ -37,6 +42,14 @@ DONE:
 **Darinka having a second nervous breakdown while testing colorized:**
 
 ![Imgur4](https://i.imgur.com/33LlHUT.jpg)
+
+**Encountered a weird bug where the built-in library worked for 1 out of 3 team members. We never managed to fix it, so we agreed on not using it:**
+
+![](https://i.imgur.com/I2gXS2J.jpg)
+
+**We also learned that it's a bad idea to set positions according to objects' IDs......that are implemented to grow with each new specimen on the field. And there were many, many specimen born and dead in each round or when creating new simulation with different parameters. What was happening:**
+
+![](https://i.imgur.com/0QGJVyB.gif)
 
 NEXT WEEK PLAN:
 - implement specimen memory
