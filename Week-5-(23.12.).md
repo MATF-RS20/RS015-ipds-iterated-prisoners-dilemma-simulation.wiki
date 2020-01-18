@@ -7,7 +7,7 @@ DONE:
 
 ![](https://i.imgur.com/bnWvuOu.gif)
 
-TODO:
+NEXT WEEK PLAN:
 - fix animation-related bugs
 - log info for graph
 - implement the actual simulation and iteration and fight logic
