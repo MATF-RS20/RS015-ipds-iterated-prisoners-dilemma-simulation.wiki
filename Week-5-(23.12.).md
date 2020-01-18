@@ -6,3 +6,9 @@ DONE:
 - ENJOYED OUR HOLIDAYS 
 
 ![](https://i.imgur.com/bnWvuOu.gif)
+
+TODO:
+- fix animation-related bugs
+- log info for graph
+- implement the actual simulation and iteration and fight logic
+- fix segfault
