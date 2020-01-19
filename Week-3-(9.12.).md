@@ -33,7 +33,7 @@ DONE:
 
 **Darinka having a nervous breakdown while testing colorized:**
 
-![Imgur3](https://i.imgur.com/cK9O4eD.jpg)
+![Imgur3](https://i.imgur.com/FaqM5YK.jpg)
 
 **Darinka having a second nervous breakdown while testing colorized:**
 
