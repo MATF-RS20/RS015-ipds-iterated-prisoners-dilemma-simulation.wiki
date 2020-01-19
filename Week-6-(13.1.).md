@@ -24,7 +24,9 @@ Testing out a faulty version of the graph:
 
 ![](https://i.imgur.com/hW6VL24.jpg)
 
-Final look:
+Dealing with runaway chickens bug:
 
 ![](https://i.imgur.com/YRNcOFf.jpg)
+
+
 
