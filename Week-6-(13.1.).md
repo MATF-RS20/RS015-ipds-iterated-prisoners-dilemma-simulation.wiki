@@ -15,6 +15,7 @@ DONE
 - added a lot of documentation
 - minor bug fixes
 - adjusted reproduction logic for a more balanced Dove-Hawk equilibrium
+- added final touches to documentation
 
 The moment we realized the .png just **might** be too big:
 
