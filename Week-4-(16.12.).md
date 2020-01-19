@@ -16,5 +16,7 @@ DONE:
 NEXT WEEK PLAN:
 - add graphical components to food
 - improve UI
+- add some sort of help system
+- fool-proof the statehistory class
 - fix bugs in program logic
 - link up the simulation with both food and specimen
