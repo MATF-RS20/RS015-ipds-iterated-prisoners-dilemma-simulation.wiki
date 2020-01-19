@@ -14,5 +14,17 @@ DONE
 - implemented timer which calls advance for MainWindow at 60fps
 - added a lot of documentation
 - minor bug fixes
+- adjusted reproduction logic for a more balanced Dove-Hawk equilibrium
+
+The moment we realized the .png just **might** be too big:
+
+![](https://i.imgur.com/gXMWyn2.jpg)
+
+Testing out a faulty version of the graph:
+
+![](https://i.imgur.com/hW6VL24.jpg)
+
+Final look:
 
 ![](https://i.imgur.com/YRNcOFf.jpg)
+
