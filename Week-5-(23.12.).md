@@ -12,3 +12,4 @@ NEXT WEEK PLAN:
 - log info for graph
 - implement the actual simulation and iteration and fight logic
 - fix segfault
+- **survive exams**
