@@ -12,3 +12,9 @@ DONE:
 **Valid UML:**
 
 ![](https://i.imgur.com/Hy75fHh.png)
+
+NEXT WEEK PLAN:
+- add graphical components to food
+- improve UI
+- fix bugs in program logic
+- link up the simulation with both food and specimen
